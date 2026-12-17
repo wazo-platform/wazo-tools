@@ -120,6 +120,7 @@ def enable_extensions(postgresql_uri):
     engine = sa.create_engine(postgresql_uri)
     engine.execute('CREATE EXTENSION IF NOT EXISTS "pgcrypto";')
     engine.execute('CREATE EXTENSION IF NOT EXISTS "uuid-ossp";')
+    engine.execute('CREATE EXTENSION IF NOT EXISTS "pg_trgm";')
     engine.dispose()
 
 
